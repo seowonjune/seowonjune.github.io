@@ -1,18 +1,26 @@
+
 ---
 title: "Proactive Defense Benchmark against Deepfake Generation"
-author: "Joonhyuk Baek*, Wonjune Seo*, Jaeyun Kim, Saerom Park†, Hoki Kim†"
+author: "Joonhyuk Baek*, Wonjune Seo*, Jae-yun Kim, Saerom Park†, Hoki Kim†"
 date: "2026-07-01"
 journal: "ICML 2026"
 external_url: "https://proceedings.mlr.press/v306/baek26e.html"
-description: "The first unified benchmark for proactive defenses against deepfake generation, covering disruption, robustness, and transferability."
+image: "/images/benchmark-overview.png"
+description: "A unified benchmark for evaluating disruption, robustness, and transferability of proactive deepfake defenses."
 tags:
   - "Deepfake"
   - "Benchmark"
   - "Generative AI Security"
 ---
 
-Proactive defenses protect images before they are published so that deepfake generators produce broken outputs, but each work evaluated them with different metrics and generators.
+*Equal contribution.
 
-We built the first comprehensive benchmark that evaluates these defenses under one protocol across pixel, perceptual, and identity metrics, and introduced a calibrated identity metric (CIDR) that corrects identity bias introduced by generators themselves. We find that fidelity and identity metrics capture distinct performance axes, and that peak white-box performance often signals overfitting rather than genuine protection.
+[Paper](https://proceedings.mlr.press/v306/baek26e.html) · [arXiv](https://arxiv.org/abs/2611.27253) · [Project Page](https://proactivedefensebenchmark.github.io/)
 
-[Paper](https://proceedings.mlr.press/v306/baek26e.html) · [arXiv](https://arxiv.org/abs/2611.27253) · [Project page](https://proactivedefensebenchmark.github.io/)
+## TL;DR
+
+Despite growing interest in proactive defenses against deepfake generation, inconsistent evaluation protocols make it difficult to compare existing methods and assess their effectiveness in practice. We introduce a comprehensive benchmark that jointly evaluates **disruption, robustness, and transferability** across diverse deepfake generators. Our findings reveal that fidelity and identity metrics capture distinct aspects of defense effectiveness, and that strong white-box performance does not necessarily translate into effective black-box protection.
+
+## Overview
+
+![Proactive Defense Benchmark Overview](/images/benchmark-overview.png)
