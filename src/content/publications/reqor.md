@@ -4,7 +4,7 @@ title: "ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned
 author: "Wonjune Seo, Minkyung Park, Saerom Park†"
 date: "2026-11-24"
 journal: "Preprint · Under Review"
-external_url: "https://arxiv.org/abs/2611.32755"
+arxiv_url: "https://arxiv.org/abs/2611.32755"
 image: "/images/reqor-overview.png"
 description: "Training-free repair of quantization-conditioned backdoors in LLMs using only benign calibration data."
 tags:
