@@ -3,7 +3,8 @@ name: "Wonjune Seo"
 avatar: "profile.jpg"
 shortBio: |-
   Undergraduate Researcher
-  Understanding AI vulnerabilities and building safe, secure, and trustworthy AI systems.institution: "UNIST · Safe AI Lab"
+  Understanding AI vulnerabilities and building safe, secure, and trustworthy AI systems.
+institution: "UNIST · Safe AI Lab"
 ---
 
 I am an undergraduate student in Computer Science and Engineering at <a href="https://www.unist.ac.kr/" style="color: #2563eb; font-weight: bold; text-decoration: none;">UNIST</a> (Ulsan National Institute of Science and Technology), where I work with Prof. Saerom Park in the <a href="https://sites.google.com/view/safe-ai-lab/home" style="color: #2563eb; font-weight: bold; text-decoration: none;">Safe AI Lab</a>.
