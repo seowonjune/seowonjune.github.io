@@ -5,7 +5,7 @@ shortBio: "Undergraduate researcher working on AI safety and security: how deplo
 institution: "UNIST · Safe AI Lab"
 ---
 
-I am an undergraduate student in Computer Science and Engineering at <a href="[https://sites.google.com/view/safe-ai-lab/home](https://www.unist.ac.kr/)" style="color: #2563eb; font-weight: bold; text-decoration: none;">UNIST</a> (Ulsan National Institute of Science and Technology), where I work with Prof. Saerom Park in the <a href="https://sites.google.com/view/safe-ai-lab/home" style="color: #2563eb; font-weight: bold; text-decoration: none;">Safe AI Lab</a>.
+I am an undergraduate student in Computer Science and Engineering at <a href="https://www.unist.ac.kr/" style="color: #2563eb; font-weight: bold; text-decoration: none;">UNIST</a> (Ulsan National Institute of Science and Technology), where I work with Prof. Saerom Park in the <a href="https://sites.google.com/view/safe-ai-lab/home" style="color: #2563eb; font-weight: bold; text-decoration: none;">Safe AI Lab</a>.
 
 My research looks at how deployed AI systems actually fail, and how to make them systems that people can trust and keep under control. I have worked on this from both the attack and defense sides, across generative models and large language models (LLMs). Going forward, I am especially interested in:
 
