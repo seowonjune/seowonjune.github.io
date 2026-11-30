@@ -32,7 +32,15 @@ const bio = bioCollection[0]?.data;
                 </p>
             )}
             {bio?.shortBio && (
-                <p class="sidebar-bio mt-2 max-md:hidden" style="white-space: pre-line;">{bio.shortBio}</p>
+                <div class="sidebar-bio mt-2 max-md:hidden"
+                     style="text-align: center;">
+                    <strong style="display: block; margin-bottom: 6px;">
+                        Undergraduate Researcher
+                    </strong>
+                    <span style="display: block;">
+                        Understanding AI vulnerabilities and building safe, secure, and trustworthy AI systems.
+                    </span>
+                </div>
             )}
             <div class="flex gap-1 flex-wrap items-center justify-center max-lg:justify-start mt-3">
                 {activeSocials.map((social) => (
