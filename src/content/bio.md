@@ -26,6 +26,32 @@ Previously, I co-founded a deepfake-prevention startup, where I led the developm
 - **2024.11** 🏅 **Excellence Award** at the 8th FSEC Research Paper Contest, Financial Security Institute
 - **2024.06** 🥈 **Grand Prize** at the AI Startup Contest, Gwangju Metropolitan City
 
+
 ## Research Interests
 
-AI Safety & Security · LLM Safety & Alignment · LLM Agent Security · Adversarial Machine Learning · Generative AI Security · Trustworthy AI
+My research focuses on understanding and mitigating vulnerabilities in AI systems, with an emphasis on building safe, secure, and trustworthy foundation models.
+
+<div style="margin-top: 16px;">
+  <div style="font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">
+    Research Focus
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+    <span style="background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">AI Safety & Security</span>
+    <span style="background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">Trustworthy AI</span>
+    <span style="background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">Safety Alignment</span>
+    <span style="background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">Adversarial ML</span>
+  </div>
+</div>
+
+<div style="margin-top: 16px; margin-bottom: 16px;">
+  <div style="font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">
+    Research Domains
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+    <span style="background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">Large Language Models</span>
+    <span style="background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">LLM Agents</span>
+    <span style="background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">Generative AI</span>
+    <span style="background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; border-radius: 20px; padding: 4px 12px; font-size: 0.85rem;">Computer Vision</span>
+  </div>
+</div>
+
