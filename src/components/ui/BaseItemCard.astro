@@ -60,11 +60,20 @@ const isPublication = href.startsWith("/publications/");
 
                 <div class="publication-links">
                     <a href={href}>Overview</a>
+                
                     {externalUrl && (
                         <a href={externalUrl}
                            target="_blank"
                            rel="noopener noreferrer">
                             Paper
+                        </a>
+                    )}
+                
+                    {arxivUrl && (
+                        <a href={arxivUrl}
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            arXiv
                         </a>
                     )}
                 </div>
