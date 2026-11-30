@@ -1,3 +1,4 @@
+
 ---
 import Tag from "./Tag.astro";
 import Icon from "./Icon.astro";
@@ -11,56 +12,182 @@ interface Props {
     extraInput?: string;
     tags?: string[];
     externalUrl?: string;
+    image?: string;
 }
 
-const { title, href, description, date, authors, extraInput, tags, externalUrl } = Astro.props;
+const {
+    title, href, description, date,
+    authors, extraInput, tags, externalUrl, image
+} = Astro.props;
+
+const isPublication = href.startsWith("/publications/");
 ---
 
-<article class="card">
+<article class:list={["card", { "publication-card": isPublication }]}>
+
+    {isPublication && image && (
+        <a href={href} class="publication-thumbnail">
+            <img src={image} alt={title} loading="lazy" />
+        </a>
+    )}
+
     <div class="card-content">
         <a href={href} class="card-title">{title}</a>
 
-        <div class="card-meta">
-            {date && (
-                <span class="flex items-center gap-1">
-                    <Icon name="Calendar" size={24} />
-                    <span>{date}</span>
-                </span>
-            )}
-            {authors && (
-                <span class="flex items-center gap-1">
-                    <Icon name="User" size={24} />
-                    <span>{authors}</span>
-                </span>
-            )}
-            {extraInput && (
-                <span class="flex items-center gap-1">
-                    <Icon name="Institution" size={24} />
-                    <span>{extraInput}</span>
-                </span>
-            )}
-        </div>
+        {isPublication ? (
+            <>
+                {authors && (
+                    <div class="publication-authors">
+                        {authors.split("Wonjune Seo").map((part, i) => (
+                            <>
+                                {i > 0 && <strong>Wonjune Seo</strong>}
+                                {part}
+                            </>
+                        ))}
+                    </div>
+                )}
 
-        {
-            tags && tags.length > 0 && (
-                <div class="flex gap-2 flex-wrap mb-3">
-                    {tags.map((tag) => (
-                        <Tag name={tag} size="sm" />
-                    ))}
+                {extraInput && (
+                    <div class="publication-venue">
+                        {extraInput}
+                    </div>
+                )}
+
+                {description && (
+                    <p class="card-desc">{description}</p>
+                )}
+
+                <div class="publication-links">
+                    <a href={href}>Overview</a>
+                    {externalUrl && (
+                        <a href={externalUrl}
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Paper
+                        </a>
+                    )}
                 </div>
-            )
-        }
+            </>
+        ) : (
+            <>
+                <div class="card-meta">
+                    {date && (
+                        <span class="flex items-center gap-1">
+                            <Icon name="Calendar" size={24} />
+                            <span>{date}</span>
+                        </span>
+                    )}
+                    {authors && (
+                        <span class="flex items-center gap-1">
+                            <Icon name="User" size={24} />
+                            <span>{authors}</span>
+                        </span>
+                    )}
+                    {extraInput && (
+                        <span class="flex items-center gap-1">
+                            <Icon name="Institution" size={24} />
+                            <span>{extraInput}</span>
+                        </span>
+                    )}
+                </div>
 
-        {description && <p class="card-desc">{description}</p>}
+                {tags && tags.length > 0 && (
+                    <div class="flex gap-2 flex-wrap mb-3">
+                        {tags.map((tag) => (
+                            <Tag name={tag} size="sm" />
+                        ))}
+                    </div>
+                )}
+
+                {description && <p class="card-desc">{description}</p>}
+            </>
+        )}
     </div>
 
-    {
-        externalUrl && (
-            <div class="flex-shrink-0">
-                <a href={externalUrl} target="_blank" rel="noopener noreferrer" class="card-link">
-                    View
-                </a>
-            </div>
-        )
-    }
+    {!isPublication && externalUrl && (
+        <div class="flex-shrink-0">
+            <a href={externalUrl}
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+                View
+            </a>
+        </div>
+    )}
 </article>
+
+<style>
+    .publication-card {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1.5rem 0;
+    }
+
+    .publication-thumbnail {
+        flex: 0 0 32%;
+        min-width: 0;
+        display: block;
+    }
+
+    .publication-thumbnail img {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+        background: #fff;
+        border-radius: 5px;
+        padding: 6px;
+    }
+
+    .publication-card .card-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .publication-card .card-title {
+        font-size: 1.05rem;
+        line-height: 1.4;
+        margin-bottom: 0.4rem;
+    }
+
+    .publication-authors {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        margin-bottom: 0.3rem;
+    }
+
+    .publication-venue {
+        color: var(--accent);
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+
+    .publication-links {
+        display: flex;
+        gap: 1rem;
+        font-size: 0.85rem;
+        margin-top: 0.6rem;
+    }
+
+    .publication-links a {
+        color: var(--accent);
+    }
+
+    .publication-links a:hover {
+        text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+        .publication-card {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 1rem;
+        }
+
+        .publication-thumbnail img {
+            height: auto;
+            max-height: 220px;
+        }
+    }
+</style>
