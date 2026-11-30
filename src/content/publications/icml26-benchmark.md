@@ -5,6 +5,7 @@ author: "Joonhyuk Baek*, Wonjune Seo*, Jae-yun Kim, Saerom Park†, Hoki Kim†"
 date: "2026-07-01"
 journal: "ICML 2026"
 external_url: "https://proceedings.mlr.press/v306/baek26e.html"
+arxiv_url: "https://arxiv.org/abs/2611.27253"
 image: "/images/benchmark-overview.png"
 description: "A unified benchmark for evaluating disruption, robustness, and transferability of proactive deepfake defenses."
 tags:
