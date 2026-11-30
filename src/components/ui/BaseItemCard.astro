@@ -12,12 +12,13 @@ interface Props {
     extraInput?: string;
     tags?: string[];
     externalUrl?: string;
+    arxivUrl?: string;
     image?: string;
 }
 
 const {
     title, href, description, date,
-    authors, extraInput, tags, externalUrl, image
+    authors, extraInput, tags, externalUrl, arxivUrl, image
 } = Astro.props;
 
 const isPublication = href.startsWith("/publications/");
