@@ -10,6 +10,7 @@ const publications = defineCollection({
         date: z.string().optional(),
         journal: z.string().optional(),
         external_url: z.string().optional(),
+        arxiv_url: z.string().optional(),
         image: z.string().optional(),
         description: z.string().optional(),
         tags: z.array(z.string()).optional(),
