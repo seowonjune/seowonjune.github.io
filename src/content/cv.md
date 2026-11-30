@@ -20,19 +20,6 @@ education:
     period: "Feb 2023 - Feb 2027"
     description: "All courses taught in English · National Science and Engineering Scholarship"
 ---
-<a href="/wonjune_s_cv.pdf"
-   target="_blank"
-   rel="noopener noreferrer"
-   style="display: inline-flex; align-items: center;
-          background: #eff6ff; color: #2563eb;
-          border: 1px solid #bfdbfe;
-          border-radius: 8px;
-          padding: 8px 16px;
-          font-weight: 600;
-          font-size: 0.9rem;
-          text-decoration: none;">
-  📄 Download CV (PDF) ↓
-</a>
 
 ## Domestic (Korean) Conferences
 
