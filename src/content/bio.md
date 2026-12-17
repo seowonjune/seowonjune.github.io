@@ -20,6 +20,7 @@ Previously, I co-founded a deepfake-prevention startup, where I led the developm
 
 ## News
 
+- **2026.12** 🎉 **ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models** accepted to **ICLR 2027**!
 - **2026.05** 🎉 **Proactive Defense Benchmark against Deepfake Generation** accepted to **ICML 2026**!
 - **2025.12** 🏅 **Excellence Award** at the 6th Military Tech Challenge
 - **2025.10** 🥇 **Best Paper Award** at the Korea Artificial Intelligence Conference
