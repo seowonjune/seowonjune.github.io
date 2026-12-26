@@ -16,7 +16,7 @@ tags:
 
 *Equal contribution.
 
-[Paper](https://proceedings.mlr.press/v306/baek26e.html) · [arXiv](https://arxiv.org/abs/2611.27253) · [Project Page](https://proactivedefensebenchmark.github.io/)
+[Paper](https://proceedings.mlr.press/v306/baek26e.html) · [ArXiv](https://arxiv.org/abs/2611.27253) · [Project Page](https://proactivedefensebenchmark.github.io/)
 
 ## TL;DR
 
