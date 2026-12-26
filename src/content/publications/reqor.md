@@ -13,7 +13,7 @@ tags:
   - "Backdoor"
 ---
 
-[Paper](https://arxiv.org/pdf/2611.32755) · [arXiv](https://arxiv.org/abs/2611.32755)
+[Paper](https://arxiv.org/pdf/2611.32755) · [arXiv](https://arxiv.org/abs/2611.32755) · [Code](https://github.com/seowonjune/ReQOR)
 
 ## TL;DR
 
