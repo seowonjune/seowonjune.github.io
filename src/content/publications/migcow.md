@@ -15,7 +15,7 @@ tags:
 
 *Equal contribution.
 
-[Paper](https://dl.acm.org/doi/10.1145/3746027.3761986) · [arXiv](https://arxiv.org/abs/2610.30914)
+[Paper](https://dl.acm.org/doi/10.1145/3746027.3761986) · [ArXiv](https://arxiv.org/abs/2610.30914)
 
 ## TL;DR
 
